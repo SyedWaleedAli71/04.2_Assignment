@@ -1,0 +1,129 @@
+body {
+    margin: 0%;
+    background-color: rgb(120, 180, 180);
+    background: url('./img/Form.png') no-repeat center center/cover;
+    color: hsl(208, 34%, 78%);
+}
+
+.mainDivv {
+    width: 95%;
+    box-shadow: 5px 5px 5px;
+    margin: 40px 50px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 14px 60px rgba(0, 0, 0, 0.1);
+}
+
+.hdiv {
+    display: flex;
+}
+
+.namediv {
+    margin-left: 150px;
+    margin-top: 10px;
+    text-shadow: 7px 9px 10px black;
+    text-decoration: underline;
+}
+
+.contactdiv {
+    margin-left: 400px;
+    margin-bottom: -10px;
+}
+
+.namediv>h1 {
+    font-size: 60px;
+    text-shadow: 7px 9px 10px black;
+}
+
+.namediv>h2 {
+    margin-top: -20px;
+    font-size: 30px;
+    text-shadow: 7px 9px 10px black;
+}
+
+.ancor>a {
+    /* text-decoration: none; */
+    color: hsl(0, 0%, 0%);
+}
+
+.ancor {
+    margin-top: -25px;
+}
+
+.secDiv {
+    display: flex;
+    text-shadow: 7px 9px 10px black;
+}
+
+.Profile {
+    margin-left: 150px;
+    font-size: 38px;
+    text-decoration: underline;
+}
+
+.para {
+    margin-left: 300px;
+}
+
+.Skill {
+    display: flex;
+    text-shadow: 7px 9px 10px black;
+}
+
+.skilhead {
+    margin-left: 150px;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.skiltext {
+    margin-left: 350px;
+    text-decoration: underline;
+    /* justify-content: space-between; */
+}
+
+.Project {
+    margin-left: 25px;
+    text-decoration: underline;
+}
+
+.Technicaldiv {
+    display: flex;
+    text-shadow: 7px 9px 10px black;
+    text-decoration: underline;
+}
+
+.Technicalhead {
+    font-size: 30px;
+    margin-left: 140px;
+    text-decoration: underline;
+}
+
+.Technicalpara {
+    margin-left: 300px;
+}
+
+.ExperienceDiv {
+    display: flex;
+    text-shadow: 7px 9px 10px black;
+    text-decoration: underline;
+}
+
+.Experiencehead {
+    font-size: 30px;
+    margin-left: 140px;
+}
+
+.ExperiencePara {
+    margin-left: 280px;
+    font-size: 20px;
+}
+
+.ExperiencePara>h6 {
+    margin-bottom: -20px;
+}
+
+.ApplePara {
+    margin-left: 400px;
+    font-size: 20px;
+}
